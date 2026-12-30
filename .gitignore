@@ -1,0 +1,11 @@
+.env
+*.env
+channels.json
+*.log
+*.pid
+*.lock
+*.bak
+*.bak*
+*.tmp.*
+.DS_Store
+node_modules/
