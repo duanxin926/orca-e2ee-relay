@@ -4,6 +4,12 @@
 
 A lightweight, zero-dependency, multi-tenant WebSocket blind relay for connecting Orca hosts behind NAT/firewalls with remote Orca clients (desktop or mobile) without ever terminating end-to-end encryption.
 
+## Why This Exists
+
+Orca officially disabled/banned **computer-to-computer** connections on its official relay service. If you want to connect one computer (such as a home Mac or laptop) to a remote Orca host on another computer (such as an office workstation behind NAT), the official relay no longer supports it.
+
+Self-hosting `orca-e2ee-relay` on your own server restores reliable, end-to-end encrypted **computer-to-computer** (as well as mobile-to-computer) remote Orca pairing under your own control, with multi-tenant channel isolation and zero plaintext visibility on the relay.
+
 ## Architecture
 
 ```
